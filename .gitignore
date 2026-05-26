@@ -1,0 +1,15 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Variables de entorno (¡AQUÍ IRÁN LAS CREDENCIALES DELICADAS!)
+.env
+
+# IDEs
+.vscode/
+.idea/
