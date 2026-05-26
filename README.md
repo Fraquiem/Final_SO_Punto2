@@ -1,3 +1,5 @@
+COnversacion de gemini: https://gemini.google.com/share/01c9bb3e5754
+
 Proceso de subir una imagen mediante Swagger:
 ![[Pasted image 20260526075153.png]]
 Verificacion de la imagen subida:
